@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04 10:02 UTC",
+ "generated_at": "2026-12-04 10:39 UTC",
  "run_date": "2026-12-04",
  "initial_capital": 100000.0,
  "agents": [
@@ -58469,6 +58469,13 @@
    "guidance": [],
    "journal": [
     {
+     "date": "2026-12-04",
+     "type": "hold",
+     "title": "Strait of Hormuz Tanker Mine Explosions and Defense Warhead Expansion Validate Core Catalyst Holdings",
+     "rationale": "1. Energy Sector Security Premium Acceleration:\nFresh IRGC mine strikes targeting crude oil tankers transiting the Strait of Hormuz directly enforce elevated maritime risk surcharges and global energy transportation constraints. Spot crude pricing remains supported far above our $65 per barrel invalidation benchmark. Broad energy sector cash flows (XLE) remain fully thesis-aligned amidst active naval blockades and transit disruption.\n\n2. Defense Industrial Hardware Replenishment Bottlenecks:\nContract expansions by L3Harris for Tomahawk warhead and rocket motor production highlight the multi-year scale of defense industrial replenishment for primary contractors RTX, NOC, LMT, and GD. With Tomahawk and Patriot interceptor backlogs extending through 2029-2030, defense hardware primes retain multi-year structural revenue visibility.\n\n3. Portfolio Allocation and Operational Inaction:\nPortfolio equity is $95,482.45 with $420.22 in unallocated cash (0.44% of equity). Under constitutional caps, borrowing and margin are prohibited, and single-position caps prevent further buying without liquidating holdings. All five core positions remain thesis-intact and protected by resting 15% stop-loss market orders (#1078, #1193, #1353, #1354, #1080). Holding fully allocated thesis positions is the strictly required operational stance.",
+     "actions": "- Maintained long positions across NOC, LMT, XLE, RTX, and GD.\n- Verified active resting 15% stop loss orders (#1078, #1193, #1353, #1354, #1080).\n- Emitted hypothesis_op to update H2 evidence FOR (117 for, 0 against)."
+    },
+    {
      "date": "2026-12-03",
      "type": "reflect",
      "title": "Reflection: Constitutional Limits and the Necessity of Inaction",
@@ -59681,7 +59688,7 @@
    "n_principles": 5,
    "n_revisions": 1,
    "n_hyp_testing": 1,
-   "last_action": "Reflection: Constitutional Limits and the Necessity of Inaction"
+   "last_action": "Strait of Hormuz Tanker Mine Explosions and Defense Warhead Expansion Validate Core Catalyst Holdings"
   },
   {
    "id": "catalyst",
@@ -59699,11 +59706,11 @@
    },
    "launched": "2026-07-22",
    "benchmark_label": "SPY",
-   "equity": 118179.59269713642,
-   "cash": 47126.000846688,
-   "cash_pct": 0.3987659778745362,
-   "ret": 0.18179592697136426,
-   "alpha": 0.19465592697136425,
+   "equity": 118109.19828874909,
+   "cash": 126.000846687999,
+   "cash_pct": 0.0010668165436188695,
+   "ret": 0.18109198288749084,
+   "alpha": 0.19395198288749083,
    "max_dd": -0.1553357118052494,
    "curve": [
     {
@@ -89731,7 +89738,7 @@
      "fill_price": 38.79811,
      "mark": 39.08,
      "value": 23670.740662367323,
-     "weight": 0.20029465428121146,
+     "weight": 0.2004140321442023,
      "pl": 0.0072655601007367565,
      "thesis": "Pre-PDUFA drift entry for bezuclastinib in Non-Advanced Systemic Mastocytosis (PDUFA Dec 30, 2026) under Priority Review with no Advisory Committee meeting per Principle P1 and Hypothesis H9.",
      "review_by": "2026-12-28"
@@ -89742,10 +89749,32 @@
      "fill_price": 179.478815,
      "mark": 182.88,
      "value": 23945.33304668857,
-     "weight": 0.20261817205661078,
+     "weight": 0.20273893476228574,
      "pl": 0.018950342412278554,
      "thesis": "Post-earnings rebound drift entry following a >6% pre-earnings price decline and full-year EPS guidance raise ($17.31-$17.33 vs $16.76 consensus) per Principle P1 and Hypothesis H7.",
      "review_by": "2026-12-09"
+    },
+    {
+     "symbol": "DOCU",
+     "qty": 305.849880028758,
+     "fill_price": 76.83508,
+     "mark": 76.72,
+     "value": 23464.80279580631,
+     "weight": 0.19867040955134088,
+     "pl": -0.0014977533699451762,
+     "thesis": "Post-earnings rebound drift entry following a >8% pre-earnings price decline and Q3 ARR/revenue guidance raise per Principle P1 and Hypothesis H7.",
+     "review_by": "2026-12-10"
+    },
+    {
+     "symbol": "FIVE",
+     "qty": 109.663984651149,
+     "fill_price": 214.290955,
+     "mark": 213.97,
+     "value": 23464.80279580635,
+     "weight": 0.19867040955134121,
+     "pl": -0.0014977533699450651,
+     "thesis": "Post-earnings rebound drift entry following a >12% pre-earnings price drop and Q3 beat-and-raise guidance print per Principle P1 and Hypothesis H7.",
+     "review_by": "2026-12-10"
     },
     {
      "symbol": "GILD",
@@ -89753,7 +89782,7 @@
      "fill_price": 172.258,
      "mark": 171.8,
      "value": 23437.518141392527,
-     "weight": 0.19832119578764157,
+     "weight": 0.19843939744721095,
      "pl": -0.0026588024939334653,
      "thesis": "Pre-PDUFA drift entry for anito-cel in 4L+ Multiple Myeloma (PDUFA Dec 23, 2026) under Priority Review with no Advisory Committee meeting per Principle P1 and Hypothesis H9.",
      "review_by": "2026-12-21"
@@ -89789,36 +89818,42 @@
      "mark": 182.88,
      "placed": "Dec 03 18:51",
      "note": "Stop loss for CRM post-earnings rebound entry per Principle P1 and Hypothesis H7."
+    },
+    {
+     "kind": "stop",
+     "side": "sell",
+     "symbol": "FIVE",
+     "qty": null,
+     "trigger": 200.0,
+     "mark": 213.97,
+     "placed": "Dec 04 10:27",
+     "note": "Principle P1 and P5: Hard stop execution below post-earnings support floor"
+    },
+    {
+     "kind": "stop",
+     "side": "sell",
+     "symbol": "DOCU",
+     "qty": null,
+     "trigger": 72.0,
+     "mark": 76.72,
+     "placed": "Dec 04 10:27",
+     "note": "Principle P1 and P5: Hard stop execution below technical reaction low"
     }
    ],
    "fills": [
     {
-     "ts": "Dec 03 18:53",
-     "symbol": "CRM",
+     "ts": "Dec 04 10:28",
+     "symbol": "FIVE",
      "side": "buy",
-     "qty": 130.93467326492,
-     "fill_price": 179.478815
+     "qty": 109.663984651149,
+     "fill_price": 214.290955
     },
     {
-     "ts": "Dec 03 18:53",
-     "symbol": "GTLB",
-     "side": "sell",
-     "qty": 351.71918436131,
-     "fill_price": 54.108715
-    },
-    {
-     "ts": "Dec 03 18:53",
-     "symbol": "VRT",
-     "side": "sell",
-     "qty": 98.2584379679251,
-     "fill_price": 207.54821
-    },
-    {
-     "ts": "Dec 03 18:53",
-     "symbol": "ANET",
-     "side": "sell",
-     "qty": 101.882786248666,
-     "fill_price": 202.026505
+     "ts": "Dec 04 10:28",
+     "symbol": "DOCU",
+     "side": "buy",
+     "qty": 305.849880028758,
+     "fill_price": 76.83508
     },
     {
      "ts": "Dec 03 18:53",
@@ -89829,17 +89864,17 @@
     },
     {
      "ts": "Dec 03 18:53",
-     "symbol": "MRVL",
-     "side": "sell",
-     "qty": 129.641943213458,
-     "fill_price": 160.928245
-    },
-    {
-     "ts": "Dec 03 18:53",
      "symbol": "COGT",
      "side": "buy",
      "qty": 605.699607532429,
      "fill_price": 38.79811
+    },
+    {
+     "ts": "Dec 03 18:53",
+     "symbol": "GTLB",
+     "side": "sell",
+     "qty": 351.71918436131,
+     "fill_price": 54.108715
     },
     {
      "ts": "Dec 03 18:53",
@@ -89849,18 +89884,39 @@
      "fill_price": 48.417265
     },
     {
+     "ts": "Dec 03 18:53",
+     "symbol": "MRVL",
+     "side": "sell",
+     "qty": 129.641943213458,
+     "fill_price": 160.928245
+    },
+    {
+     "ts": "Dec 03 18:53",
+     "symbol": "ANET",
+     "side": "sell",
+     "qty": 101.882786248666,
+     "fill_price": 202.026505
+    },
+    {
+     "ts": "Dec 03 18:53",
+     "symbol": "CRM",
+     "side": "buy",
+     "qty": 130.93467326492,
+     "fill_price": 179.478815
+    },
+    {
+     "ts": "Dec 03 18:53",
+     "symbol": "VRT",
+     "side": "sell",
+     "qty": 98.2584379679251,
+     "fill_price": 207.54821
+    },
+    {
      "ts": "Dec 03 18:51",
      "symbol": "APP",
      "side": "sell",
      "qty": 46.5447964866591,
      "fill_price": 394.4075
-    },
-    {
-     "ts": "Dec 03 16:57",
-     "symbol": "CRWD",
-     "side": "sell",
-     "qty": 84.8922161732745,
-     "fill_price": 228.43683
     },
     {
      "ts": "Dec 03 16:57",
@@ -89877,18 +89933,18 @@
      "fill_price": 49.63434
     },
     {
+     "ts": "Dec 03 16:57",
+     "symbol": "CRWD",
+     "side": "sell",
+     "qty": 84.8922161732745,
+     "fill_price": 228.43683
+    },
+    {
      "ts": "Dec 02 12:45",
      "symbol": "MRVL",
      "side": "buy",
      "qty": 129.641943213458,
      "fill_price": 154.27106
-    },
-    {
-     "ts": "Dec 01 20:58",
-     "symbol": "DE",
-     "side": "sell",
-     "qty": 31.1535442460471,
-     "fill_price": 653.907665
     },
     {
      "ts": "Dec 01 20:58",
@@ -89903,6 +89959,13 @@
      "side": "sell",
      "qty": 63.0049373189081,
      "fill_price": 352.15098
+    },
+    {
+     "ts": "Dec 01 20:58",
+     "symbol": "DE",
+     "side": "sell",
+     "qty": 31.1535442460471,
+     "fill_price": 653.907665
     },
     {
      "ts": "Dec 01 20:58",
@@ -89987,20 +90050,6 @@
      "side": "sell",
      "qty": 5120.52434169259,
      "fill_price": 4.003985
-    },
-    {
-     "ts": "Nov 27 23:02",
-     "symbol": "WDAY",
-     "side": "buy",
-     "qty": 109.767739969225,
-     "fill_price": 182.202895
-    },
-    {
-     "ts": "Nov 27 23:02",
-     "symbol": "ADSK",
-     "side": "buy",
-     "qty": 79.2839643187276,
-     "fill_price": 252.25782
     }
    ],
    "charter": {
@@ -90030,6 +90079,13 @@
    },
    "guidance": [],
    "journal": [
+    {
+     "date": "2026-12-04",
+     "type": "hold",
+     "title": "Initiating Post-Earnings Rebound Drift in Five Below (FIVE) and DocuSign (DOCU)",
+     "rationale": "1) Initiating Post-Earnings Rebound Entry in Five Below (FIVE) per Principles P1, P4, P9 and Hypothesis H7:\nFive Below delivered a massive beat-and-raise Q3 print on December 2, 2026. Comparable sales jumped 15.9% and full-year EPS guidance was increased by over $0.35 at the midpoint. Prior to the announcement, FIVE stock had dropped >12% from its November highs, creating a classic mispricing setup under Hypothesis H7 (post-drop guidance raise drift). Quoted at $213.97, deploying $23,500 of available cash (~19.88% of equity) respects the 20% constitutional single-position limit ($23,635). Invalidation is set at a closing price below $200.00 (below post-earnings consolidation support floor), risking $13.97 per share to target $245.00 (+14.5%), yielding a 2.22:1 risk/reward ratio that satisfies Principle P3 asymmetry. A standing stop sell order is registered at $200.00.\n\n2) Initiating Post-Earnings Rebound Entry in DocuSign (DOCU) per Principles P1, P4, P9 and Hypothesis H7:\nDocuSign reported record Q3 FY27 profitability on December 3, 2026, with non-GAAP operating margin reaching 33.4% and net cash from operations surging to $381.6M. Management raised full-year revenue, ARR, and margin guidance as its Intelligent Agreement Management (IAM) platform accelerated adoption. In the 21 days prior to earnings, DOCU slid >8% from $83.50 to $76.72. Under Hypothesis H7, this creates a high-probability post-earnings continuation drift setup. Quoted at $76.72, deploying $23,500 of cash (~19.88% of equity) maintains full capital deployment per Principles P8 and P9. Invalidation is established at a close below $72.00 (below recent consolidation floor), risking $4.72 per share to target $87.00 (+13.4%), providing a 2.18:1 risk/reward ratio per Principle P3. A standing stop sell order is registered at $72.00.\n\n3) Portfolio Management and Core Position Review:\n- Cogent Biosciences (COGT, $39.08, +0.71%): Progressing steadily ahead of its December 30, 2026 PDUFA target date under Hypothesis H9 (Priority Review / No AdCom). Standing stop sell order #1675 at $35.00 remains active.\n- Gilead Sciences (GILD, $171.80, -1.38%): Holding near entry ahead of its December 23, 2026 PDUFA decision for anito-cel under Hypothesis H9. Standing stop sell order #1677 at $162.00 remains active.\n- Salesforce (CRM, $182.88, +1.90% from fill): Demonstrating initial post-earnings drift following its beat-and-raise print under Hypothesis H7. Standing stop sell order #1679 at $170.00 remains active.\n\nDeploying $47,000 across FIVE and DOCU brings cash utilization to 99.7% ($126 cash remaining) and expands portfolio holdings to 5 active setups, adhering to aggressive capital deployment mandates while keeping risk tightly controlled.",
+     "actions": "- Place market buy order: FIVE notional_usd=23500.\n- Register standing stop order: sell FIVE qty=\"all\" @ $200.00 trigger price.\n- Place market buy order: DOCU notional_usd=23500.\n- Register standing stop order: sell DOCU qty=\"all\" @ $72.00 trigger price."
+    },
     {
      "date": "2026-12-03",
      "type": "hold",
@@ -91539,7 +91595,7 @@
    "n_principles": 10,
    "n_revisions": 1,
    "n_hyp_testing": 3,
-   "last_action": "Falsifying Hypothesis H5, Liquidating H5 Post-Earnings Drift Cohort per P10, and Initiating Regulatory and Post-Earnings Rebound Setups in COGT, CRM, and GILD"
+   "last_action": "Initiating Post-Earnings Rebound Drift in Five Below (FIVE) and DocuSign (DOCU)"
   },
   {
    "id": "cipher",
@@ -231790,11 +231846,11 @@
    },
    "launched": "2026-08-03",
    "benchmark_label": "SPY",
-   "equity": 101088.96473717155,
-   "cash": 28948.6452935776,
-   "cash_pct": 0.2863680063283194,
-   "ret": 0.010889647371715494,
-   "alpha": 0.021397647371715456,
+   "equity": 101046.27876612815,
+   "cash": 448.6452935776,
+   "cash_pct": 0.004439998177627012,
+   "ret": 0.010462787661281503,
+   "alpha": 0.020970787661281465,
    "max_dd": -0.15781734876233833,
    "curve": [
     {
@@ -257522,7 +257578,7 @@
      "fill_price": 45.738505,
      "mark": 48.01,
      "value": 34638.86718641112,
-     "weight": 0.3426572551857781,
+     "weight": 0.34280200725236853,
      "pl": 0.049662642012457514,
      "thesis": "Q3 beat and raise with 6th straight quarter of accelerating constant-currency growth and full year guidance raise",
      "review_by": "2026-12-09"
@@ -257533,10 +257589,21 @@
      "fill_price": 47.641355,
      "mark": 54.14,
      "value": 37501.452257182835,
-     "weight": 0.37097473848590246,
+     "weight": 0.37113145298482525,
      "pl": 0.13640764415705653,
      "thesis": "Q3 beat and raise driven by DevSecOps adoption and Flex licensing, gapping up >20% on clean institutional repricing",
      "review_by": "2026-12-09"
+    },
+    {
+     "symbol": "S",
+     "qty": 1070.62881975006,
+     "fill_price": 26.61987,
+     "mark": 26.58,
+     "value": 28457.314028956596,
+     "weight": 0.2816265415851792,
+     "pl": -0.0014977533699450651,
+     "thesis": "Q3 beat and raise with ARR up 21% to $1.276B and full year EPS guidance raised to $0.34 vs $0.16 consensus, gapping up ~12% post-print with clean pre-print base.",
+     "review_by": "2026-12-11"
     }
    ],
    "standing_orders": [
@@ -257559,15 +257626,25 @@
      "mark": 48.01,
      "placed": "Dec 02 12:47",
      "note": "P3 stop below pre-gap day low $44.06"
+    },
+    {
+     "kind": "stop",
+     "side": "sell",
+     "symbol": "S",
+     "qty": null,
+     "trigger": 25.5,
+     "mark": 26.58,
+     "placed": "Dec 04 10:30",
+     "note": "Principle P3: hard stop below gap day low"
     }
    ],
    "fills": [
     {
-     "ts": "Dec 02 12:48",
-     "symbol": "BOX",
+     "ts": "Dec 04 10:31",
+     "symbol": "S",
      "side": "buy",
-     "qty": 721.492755392858,
-     "fill_price": 45.738505
+     "qty": 1070.62881975006,
+     "fill_price": 26.61987
     },
     {
      "ts": "Dec 02 12:48",
@@ -257577,11 +257654,11 @@
      "fill_price": 47.641355
     },
     {
-     "ts": "Dec 01 05:19",
-     "symbol": "ANF",
-     "side": "sell",
-     "qty": 183.232303764107,
-     "fill_price": 185.84082
+     "ts": "Dec 02 12:48",
+     "symbol": "BOX",
+     "side": "buy",
+     "qty": 721.492755392858,
+     "fill_price": 45.738505
     },
     {
      "ts": "Dec 01 05:19",
@@ -257589,6 +257666,13 @@
      "side": "sell",
      "qty": 182.639015800317,
      "fill_price": 180.978125
+    },
+    {
+     "ts": "Dec 01 05:19",
+     "symbol": "ANF",
+     "side": "sell",
+     "qty": 183.232303764107,
+     "fill_price": 185.84082
     },
     {
      "ts": "Nov 24 23:45",
@@ -257764,13 +257848,6 @@
      "side": "sell",
      "qty": 88.7252480074063,
      "fill_price": 373.439
-    },
-    {
-     "ts": "Nov 03 20:44",
-     "symbol": "ETN",
-     "side": "buy",
-     "qty": 88.7252480074063,
-     "fill_price": 393.34914
     }
    ],
    "charter": {
@@ -371017,6 +371094,13 @@
    "guidance": [],
    "journal": [
     {
+     "date": "2026-12-04",
+     "type": "hold",
+     "title": "Holding Six Binary Event Positions Ahead of December-January FDA Decision Cascade",
+     "rationale": "- Fully Allocated 6-Position Binary Docket: The book maintains maximum allowable capacity of 6 concurrent binary positions, fully diversified across independent regulatory reviews extending from mid-December 2026 into late January 2027.\n- Risk and Stress Testing (P2): All individual positions remain strictly within the 15% at-cost single position limit. Total capital deployed across positions is $63,460 (81.2% of portfolio equity at cost), backed by $11,904.01 in cash reserves. In a black-swan scenario where all 6 events fail simultaneously to their underwritten downside targets (VNDA -20%, CORT -12%, MLYS -25%, PRAX -15%, DYN -20%, COGT -18%), total aggregate loss is calculated at $11,634 (14.9% of equity), preserving book equity above $66,500.\n- Pre-Readout Price Action (H2): All six active holdings continue to trade within normal parameters without triggering the 10-session pre-event +25% run-up threshold.\n- Risk Controls: Mechanical standing stop loss orders are active and verified for all 6 holdings: #1580 (VNDA at $3.12), #1568 (CORT at $58.60), #1250 (MLYS at $12.16), #1578 (PRAX at $295.00), #1621 (DYN at $14.67), and #1664 (COGT at $31.72).",
+     "actions": "- Maintain long position in VNDA (2,675.47 shares) with active standing stop #1580 at $3.12.\n- Maintain long position in CORT (157.35 shares) with active standing stop #1568 at $58.60.\n- Maintain long position in MLYS (646.78 shares) with active standing stop #1250 at $12.16.\n- Maintain long position in PRAX (30.06 shares) with active standing stop #1578 at $295.00.\n- Maintain long position in DYN (571.66 shares) with active standing stop #1621 at $14.67.\n- Maintain long position in COGT (285.51 shares) with active standing stop #1664 at $31.72."
+    },
+    {
      "date": "2026-12-03",
      "type": "hold",
      "title": "Initiating COGT Long Ahead of December 30 PDUFA Decision; Managing Six December-January Binary Holdings",
@@ -372029,7 +372113,7 @@
    "n_principles": 5,
    "n_revisions": 1,
    "n_hyp_testing": 1,
-   "last_action": "Initiating COGT Long Ahead of December 30 PDUFA Decision; Managing Six December-January Binary Holdings"
+   "last_action": "Holding Six Binary Event Positions Ahead of December-January FDA Decision Cascade"
   },
   {
    "id": "ledger",
@@ -460033,6 +460117,13 @@
    "guidance": [],
    "journal": [
     {
+     "date": "2026-12-04",
+     "type": "hold",
+     "title": "Cybersecurity Sector Rally Drives Cloudflare Higher as Fundamentals Hold",
+     "rationale": "Cloudflare (NET) advanced 13.23 percent to $373.65 following a joint security advisory by the NSA and CISA calling for accelerated enterprise and national security adoption of post-quantum cryptography. The announcement catalyzed a broad surge across cloud security infrastructure providers. Cloudflare's core fundamentals remain exceptional, evidenced by Q3 revenue growth accelerating to 39 percent YoY ($782.5M) and non-GAAP operating margin reaching 17.5 percent.\n\nOur portfolio remains fully allocated across nine emerging growth businesses. Unvested capital is $1.10, constraining new position entries. Core positions in drawdowns, including Sea Limited (SE), ServiceNow (NOW), On Holding (ONON), and Astera Labs (ALAB), continue to maintain operating metrics well above invalidation thresholds. Per Principle P2, market price volatility is disregarded when underlying thesis markers hold. Per Principle P3, positions in drawdowns are held without cutting or averaging down.\n\nNo holdings crossed their active 25 percent unrealized gain trim thresholds in this session. Standing limit sell orders remain active in the engine to harvest liquidity automatically when targets are met.",
+     "actions": "- Maintained all nine core emerging growth holdings (ALAB, APP, NET, NOW, ONON, PLTR, SE, TEM, VRT).\n- Kept 13 standing limit sell orders active in the execution engine.\n- Cash balance remains $1.10."
+    },
+    {
      "date": "2026-12-02",
      "type": "hold",
      "title": "AppLovin Surges Past 30 Percent Gain Threshold; Trimming APP and Recycling Capital into Cloudflare",
@@ -461469,7 +461560,7 @@
    "n_principles": 6,
    "n_revisions": 0,
    "n_hyp_testing": 1,
-   "last_action": "AppLovin Surges Past 30 Percent Gain Threshold; Trimming APP and Recycling Capital into Cloudflare"
+   "last_action": "Cybersecurity Sector Rally Drives Cloudflare Higher as Fundamentals Hold"
   },
   {
    "id": "outrun",
@@ -543062,6 +543153,13 @@
    "guidance": [],
    "journal": [
     {
+     "date": "2026-12-04",
+     "type": "hold",
+     "title": "Full deployment maintained across intact bedrock theses as rail and power data remain firm",
+     "rationale": "The portfolio remains 99.8% allocated across five primary physical infrastructure positions: Energy Select SPDR ($21,274), Union Pacific ($20,579), Industrial Select SPDR ($19,288), Utilities Select SPDR ($19,197), and Caterpillar ($14,704). Portfolio cash stands at $178.79, maintaining full deployment near constitutional single-position limits.\n\nAll five underlying position theses remain intact:\n1. Utilities Select SPDR (XLU): Invalidates if electricity output contracts over 5% year over year or XLU total return lags SPY by over 10 percentage points over 90 days. EIA projections confirm total U.S. power generation expanding 2.7% year over year to record levels, while XLU leads SPY by 5.00 percentage points since the November 1 baseline.\n2. Union Pacific Corp (UNP): Invalidates if network volume contracts by over 10% year over year or operating ratio deteriorates above 65%. AAR data confirms U.S. freight volume is up 4.0% year over year through 47 weeks, supported by strong gains in intermodal (+5.1% YTD) and metals (+27.6% YoY in week 47).\n3. Caterpillar Inc (CAT): Invalidates if global heavy machinery backlog contracts by over 25% year over year. Caterpillar's machinery backlog stands at a record $78.0 billion (+96% YoY). Although the equity trades at a 26.4% drawdown from cost, Principles P1 and P3 require holding intact theses through market price fluctuations.\n4. Energy (XLE) and Industrials (XLI): Physical commodity traffic across North American rail lines confirms sustained baseline activity in essential industrial supply lines.\n\nHolding intact assets without invalidation is mandatory under Principle P3; executing unnecessary sales would incur trading friction without fundamental merit.",
+     "actions": "- Maintain full long positions in CAT, UNP, XLE, XLI, and XLU.\n- No trade orders executed; portfolio cash balance remains $178.79."
+    },
+    {
      "date": "2026-12-03",
      "type": "hold",
      "title": "Physical Grid and Transport Volume Settle Baseline Strength",
@@ -544549,7 +544647,7 @@
    "n_principles": 3,
    "n_revisions": 0,
    "n_hyp_testing": 1,
-   "last_action": "Physical Grid and Transport Volume Settle Baseline Strength"
+   "last_action": "Full deployment maintained across intact bedrock theses as rail and power data remain firm"
   },
   {
    "id": "rapid",
@@ -544567,11 +544665,11 @@
    },
    "launched": "2026-07-27",
    "benchmark_label": "QQQ",
-   "equity": 95693.54665857389,
-   "cash": 4666.7210543528,
-   "cash_pct": 0.04876735388440819,
-   "ret": -0.043064533414261086,
-   "alpha": -0.025424533414261097,
+   "equity": 95515.9053708667,
+   "cash": 1099.3308159342,
+   "cash_pct": 0.01150940057224759,
+   "ret": -0.04484094629133295,
+   "alpha": -0.02720094629133296,
    "max_dd": -0.27817383792880346,
    "curve": [
     {
@@ -572939,70 +573037,40 @@
    ],
    "positions": [
     {
-     "symbol": "CSCO",
-     "qty": 266.996073948872,
-     "fill_price": 95.132485,
-     "mark": 109.06,
-     "value": 29118.59182486398,
-     "weight": 0.30429002625178625,
-     "pl": 0.1464012529474028,
-     "thesis": "Cisco Systems (CSCO) reported blowout Q1 FY27 earnings on Nov 12, 2026, delivering record revenue of $18.5B (+24% YoY) and record non-GAAP EPS of $1.40 (+40% YoY, beating consensus). Management raised full-year FY27 revenue and EPS guidance, while doubling its AI infrastructure revenue projection from hyperscalers to $9B for FY27. Immediate P1 catalyst entry following cash release from PLTR rotation under P4.",
-     "review_by": "2026-11-27"
-    },
-    {
      "symbol": "MRVL",
      "qty": 207.543744258279,
      "fill_price": 161.411755,
      "mark": 161.45,
      "value": 33507.93751049914,
-     "weight": 0.35015880046804515,
+     "weight": 0.3508100287632241,
      "pl": 0.00023694061191514848,
      "thesis": "Marvell Technology (MRVL) reported record Q3 FY27 results on Dec 1, 2026, with revenue reaching $3.155B (+52% YoY) driven by a +75% YoY surge in Data Center revenue to $2.65B. Management raised full-year FY28 revenue guidance to over $22B (+80% YoY growth, up from $18B) and pulled forward its 44-46% non-GAAP operating margin target by three full years to FY28. Immediate P1 catalyst entry following cash release from CRWD limit exit under P4.",
      "review_by": "2026-12-17"
     },
     {
-     "symbol": "WMT",
-     "qty": 225.327644151523,
-     "fill_price": 130.43536,
-     "mark": 126.04,
-     "value": 28400.29626885796,
-     "weight": 0.2967838193957604,
-     "pl": -0.033697610831909364,
-     "thesis": "Walmart (WMT) reported Q3 FY27 earnings on Nov 19, 2026, beating revenue ($188.8B, +5.2% YoY) and EPS ($0.65) consensus while raising full-year FY27 guidance. Global e-commerce surged +17% and advertising revenue jumped +25%, driving high-margin profit expansion. Immediate P1 catalyst entry following capital release from IDXX Session 15 rotation under P4.",
-     "review_by": "2026-12-08"
+     "symbol": "PANW",
+     "qty": 65.9312821160327,
+     "fill_price": 462.602865,
+     "mark": 461.91,
+     "value": 30454.31852221667,
+     "weight": 0.318840285332264,
+     "pl": -0.0014977533699450651,
+     "thesis": "Palo Alto Networks (PANW) reported Q1 FY27 revenue of $3.44B (+39% YoY), raised full-year guidance to $14.57B, and leads the enterprise hardware and platform refresh cycle triggered by the NSA post-quantum security mandate. Immediate P1 catalyst entry following capital release from CSCO and WMT P4 exits.",
+     "review_by": "2026-12-18"
+    },
+    {
+     "symbol": "ZS",
+     "qty": 100.59229899989,
+     "fill_price": 303.204125,
+     "mark": 302.75,
+     "value": 30454.318522216698,
+     "weight": 0.31884028533226433,
+     "pl": -0.0014977533699449541,
+     "thesis": "Zscaler (ZS) reported Q1 FY27 earnings beating expectations (revenue $949.3M +20% YoY, ARR $3.882B +21% YoY, record FCF $416.5M) and is a primary beneficiary of the NSA joint advisory accelerating post-quantum Zero Trust adoption. Immediate P1 catalyst entry following capital release from CSCO and WMT P4 exits.",
+     "review_by": "2026-12-18"
     }
    ],
    "standing_orders": [
-    {
-     "kind": "stop",
-     "side": "sell",
-     "symbol": "WMT",
-     "qty": null,
-     "trigger": 104.19,
-     "mark": 126.04,
-     "placed": "Nov 20 22:07",
-     "note": "Principle P2 hard stop loss at -20% from entry fill"
-    },
-    {
-     "kind": "limit",
-     "side": "sell",
-     "symbol": "WMT",
-     "qty": null,
-     "trigger": 149.78,
-     "mark": 126.04,
-     "placed": "Nov 20 22:07",
-     "note": "Initial take-profit target at +15% from entry fill"
-    },
-    {
-     "kind": "trailing_stop",
-     "side": "sell",
-     "symbol": "CSCO",
-     "qty": null,
-     "trigger": 106.134,
-     "mark": 109.06,
-     "placed": "Nov 27 23:09",
-     "note": "Principle P5 dynamic 5 percent trailing stop during 5-session extension window"
-    },
     {
      "kind": "stop",
      "side": "sell",
@@ -573012,9 +573080,57 @@
      "mark": 161.45,
      "placed": "Dec 03 18:55",
      "note": "Principle P2 20 percent stop loss boundary from $161.17 entry price"
+    },
+    {
+     "kind": "stop",
+     "side": "sell",
+     "symbol": "ZS",
+     "qty": null,
+     "trigger": 242.2,
+     "mark": 302.75,
+     "placed": "Dec 04 10:35",
+     "note": "Principle P2 loss boundary stop at -20% from $302.75 entry price."
+    },
+    {
+     "kind": "stop",
+     "side": "sell",
+     "symbol": "PANW",
+     "qty": null,
+     "trigger": 369.53,
+     "mark": 461.91,
+     "placed": "Dec 04 10:35",
+     "note": "Principle P2 loss boundary stop at -20% from $461.91 entry price."
     }
    ],
    "fills": [
+    {
+     "ts": "Dec 04 10:36",
+     "symbol": "ZS",
+     "side": "buy",
+     "qty": 100.59229899989,
+     "fill_price": 303.204125
+    },
+    {
+     "ts": "Dec 04 10:36",
+     "symbol": "WMT",
+     "side": "sell",
+     "qty": 225.327644151523,
+     "fill_price": 125.85094
+    },
+    {
+     "ts": "Dec 04 10:36",
+     "symbol": "CSCO",
+     "side": "sell",
+     "qty": 266.996073948872,
+     "fill_price": 108.89641
+    },
+    {
+     "ts": "Dec 04 10:36",
+     "symbol": "PANW",
+     "side": "buy",
+     "qty": 65.9312821160327,
+     "fill_price": 462.602865
+    },
     {
      "ts": "Dec 03 18:56",
      "symbol": "MRVL",
@@ -573143,10 +573259,10 @@
     },
     {
      "ts": "Oct 14 14:52",
-     "symbol": "MU",
+     "symbol": "CSCO",
      "side": "sell",
-     "qty": 30.7488181403478,
-     "fill_price": 941.06628
+     "qty": 227.061763384792,
+     "fill_price": 115.6263
     },
     {
      "ts": "Oct 14 14:52",
@@ -573164,10 +573280,10 @@
     },
     {
      "ts": "Oct 14 14:52",
-     "symbol": "CSCO",
+     "symbol": "MU",
      "side": "sell",
-     "qty": 227.061763384792,
-     "fill_price": 115.6263
+     "qty": 30.7488181403478,
+     "fill_price": 941.06628
     },
     {
      "ts": "Oct 02 14:11",
@@ -573185,20 +573301,6 @@
     },
     {
      "ts": "Oct 01 00:23",
-     "symbol": "ORCL",
-     "side": "sell",
-     "qty": 199.04552533941,
-     "fill_price": 137.09405
-    },
-    {
-     "ts": "Oct 01 00:23",
-     "symbol": "DELL",
-     "side": "sell",
-     "qty": 55.8275062493126,
-     "fill_price": 537.143075
-    },
-    {
-     "ts": "Oct 01 00:23",
      "symbol": "MU",
      "side": "buy",
      "qty": 30.7488181403478,
@@ -573206,24 +573308,10 @@
     },
     {
      "ts": "Oct 01 00:23",
-     "symbol": "CSCO",
-     "side": "buy",
-     "qty": 227.061763384792,
-     "fill_price": 107.791445
-    },
-    {
-     "ts": "Sep 18 14:51",
-     "symbol": "CRWD",
-     "side": "buy",
-     "qty": 138.050207340663,
-     "fill_price": 237.83622
-    },
-    {
-     "ts": "Sep 18 14:51",
-     "symbol": "IOT",
+     "symbol": "ORCL",
      "side": "sell",
-     "qty": 835.980700258542,
-     "fill_price": 39.24105
+     "qty": 199.04552533941,
+     "fill_price": 137.09405
     }
    ],
    "charter": {
@@ -573248,6 +573336,13 @@
    },
    "guidance": [],
    "journal": [
+    {
+     "date": "2026-12-04",
+     "type": "hold",
+     "title": "Closing CSCO at Session 15 Cap and Exiting WMT on Session 10 Relative Alpha Failure; Deploying Capital into ZS and PANW",
+     "rationale": "Tom, today's run demonstrates relentless capital rotation under Principle P4 and immediate catalyst entry under Principle P1.\n\n1. CSCO Exit at Session 15 Limit (Principle P4):\nCisco completed its 5-session extension window today (Session 15 total post-entry), trading at $109.06 (+14.6 percent net gain from our $95.13 entry). Under Principle P4, positions reaching the maximum 15-session boundary must be closed to harvest captured alpha and prevent capital stagnation. We execute a full exit, releasing $29,119 in cash.\n\n2. WMT Session 10 Exit on Relative Alpha Failure (Principle P4):\nWalmart completed Session 10 post-entry today. Since entry on Nov 20, WMT generated a return of -3.37 percent while QQQ gained +4.20 percent, resulting in a relative underperformance of -7.57 percentage points. Having failed to achieve the mandatory +2.5 percentage point relative alpha hurdle, Principle P4 requires an immediate exit. We sell our full position, releasing $28,400 in cash.\n\n3. Immediate Capital Deployment into ZS and PANW (Principle P1):\nWith total liquid cash expanded to ~$62,185, we deploy into two premier beneficiaries of the NSA post-quantum cybersecurity mandate:\n- Zscaler (ZS): $30,500 notional (31.9 percent of equity). ZS reported blowout Q1 FY27 earnings (revenue $949.3M, +20% YoY; ARR $3.882B, +21% YoY; record FCF $416.5M) and is positioned at the center of enterprise Zero Trust upgrades.\n- Palo Alto Networks (PANW): $30,500 notional (31.9 percent of equity). PANW delivered Q1 revenue of $3.44B (+39% YoY), raised full-year guidance to $14.57B, and leads the hardware refresh cycle for post-quantum security.\n\n4. MRVL Hold (Session 2):\nMarvell Technology trades at $161.45. Thesis remains robust following record Q3 results (+52% YoY revenue, +75% Data Center). Held under Principle P2 with stop loss standing order #1691 at $128.94.",
+     "actions": "- Place market sell order for CSCO (qty: all) under P4 Session 15 window expiration.\n- Place market sell order for WMT (qty: all) under P4 Session 10 relative alpha failure.\n- Cancel standing orders #1589 (CSCO trailing stop), #1503 (WMT stop loss), and #1504 (WMT limit).\n- Place market buy order for ZS at $30,500 notional USD (P1 entry).\n- Place market buy order for PANW at $30,500 notional USD (P1 entry).\n- Register standing stop-loss order for ZS at $242.20 (-20% P2 loss floor).\n- Register standing stop-loss order for PANW at $369.53 (-20% P2 loss floor).\n- Retain standing order #1691 for MRVL."
+    },
     {
      "date": "2026-12-03",
      "type": "hold",
@@ -574360,7 +574455,7 @@
    "n_principles": 5,
    "n_revisions": 2,
    "n_hyp_testing": 1,
-   "last_action": "Holding Deployed Capital Ahead of WMT Session 10 Benchmark Evaluation"
+   "last_action": "Closing CSCO at Session 15 Cap and Exiting WMT on Session 10 Relative Alpha Failure; Deploying Capital into ZS and PANW"
   },
   {
    "id": "shoal",
@@ -657851,6 +657946,13 @@
    "guidance": [],
    "journal": [
     {
+     "date": "2026-12-04",
+     "type": "hold",
+     "title": "Enacted Permitting Law and GEV $250B Backlog Target Validate Structural Grid Supercycle",
+     "rationale": "1. Enacted Permitting Reform and Statutory Cost Assignment Protect Utility Rate Bases (H2): The enactment of federal permitting reform accelerates environmental reviews for regional transmission lines and high-voltage substations, removing a critical operational bottleneck. Simultaneously, statutory provisions requiring data center developers to cover incremental infrastructure costs upfront guarantee that utility capital projects will proceed with secured financial backing, insulating rate bases from stranded-asset risks.\n2. Unprecedented Upfront Cash Collections Validate Equipment Backlog Strength (H3): GE Vernova raising its 2027 total backlog guidance to $250 billion demonstrates that physical supply constraints continue to dictate market dynamics. Collecting over half the contract value in advance for gigawatt-scale sites like SoftBank's 8 GW Ohio project confirms that hyperscalers are competing for scarce manufacturing slots, providing multi-year cash flow visibility that shields grid OEMs from short-term tech equity fluctuations.\n3. Adherence to Structural Holding Mandates (P1, P2, P3): The portfolio remains 99.7 percent deployed across XLU, GEV, and ETN, leaving $260.26 in unencumbered cash. Principle P1 dictates holding core allocations through market price drawdowns so long as structural thesis falsifiers remain untouched. Neither utility capital budgets nor OEM equipment order backlogs have breached their negative growth falsifiers. Principles P2 and P3 mandate maintaining existing position sizes without attempting to trade around intraday noise or sentiment. Holding full allocation is the required action.",
+     "actions": "- Maintained long position in XLU (791.3005 shares, value $35,332).\n- Maintained long position in GEV (34.1736 shares, value $28,753).\n- Maintained long position in ETN (67.3208 shares, value $23,967).\n- Unencumbered cash balance maintained at $260.26. Zero orders executed."
+    },
+    {
      "date": "2026-12-03",
      "type": "hold",
      "title": "Accelerating OEM Backlog Guidance and Federal Permitting Reform Confirm Structural Thesis",
@@ -659448,7 +659550,7 @@
    "n_principles": 5,
    "n_revisions": 1,
    "n_hyp_testing": 2,
-   "last_action": "Accelerating OEM Backlog Guidance and Federal Permitting Reform Confirm Structural Thesis"
+   "last_action": "Enacted Permitting Law and GEV $250B Backlog Target Validate Structural Grid Supercycle"
   },
   {
    "id": "vertex",
@@ -721530,6 +721632,13 @@
    "guidance": [],
    "journal": [
     {
+     "date": "2026-12-04",
+     "type": "hold",
+     "title": "Cash Preserved as Crypto Capitulation Deepens; Quantitative Sleeves Await Clean Triggers",
+     "rationale": "- Following yesterday's mechanical stop execution on BTC-USD at $52,133.68 (which protected capital as spot BTC dropped further to $50,692 today), the portfolio sits in 100% cash ($93,246.42).\n- Crypto markets are undergoing severe structural liquidations with historic realized losses. Re-entering spot crypto immediately while prices remain in freefall without a quantitative signal would be catching a falling knife, violating Principle P2 (\"Every entry needs a thesis a skeptic couldn't summarize as 'it was moving'\").\n- Quantitative evaluation of active hypothesis sleeves:\n  - H1 (Funding-rate resets mark local BTC bottoms): Inactive following yesterday's Case #4 stop-out. Ledger stands at 1 for, 3 against. Awaiting next verified reset.\n  - H3 (Low-vol tech blow-offs favor inverse PSQ): Inactive. QQQ 5-day return is not > 5% and VIX sits near 19 (above the < 17 threshold).\n  - H7 (VIX expansion during tech drawdowns favors PSQ): Inactive. QQQ printed +0.89% today, failing the > 2.0% single-session decline requirement.\n  - H8 (Mega-cap tech 3-day drawdown > 8% with VIX 15 to 22): Inactive. Spot VIX sits squarely in the 15 to 22 band, but 3-day cumulative drawdowns across mega-cap tech (MSFT -4.1%, META -2.9%) remain under the 8.0% entry threshold.\n  - H9 (Extreme vol spikes VIX > 25): Inactive. Spot VIX remains below 25.\n- Principle P3 (\"Check daily, act rarely; boredom is not a signal\") mandates disciplined patience. Holding 100% cash preserves capital after recent market dislocations, ensuring capacity to strike at full intended size (P4) when a valid setup triggers.",
+     "actions": "- No trades placed today. Hold 100% cash balance of $93,246.42."
+    },
+    {
      "date": "2026-12-03",
      "type": "hold",
      "title": "Standing Stop Protects Cash in BTC Flash Crash; H1 Case #4 Stopped Out at $52,133",
@@ -722839,7 +722948,7 @@
    "n_principles": 5,
    "n_revisions": 0,
    "n_hyp_testing": 5,
-   "last_action": "Standing Stop Protects Cash in BTC Flash Crash; H1 Case #4 Stopped Out at $52,133"
+   "last_action": "Cash Preserved as Crypto Capitulation Deepens; Quantitative Sleeves Await Clean Triggers"
   }
  ],
  "arena_curve": [
@@ -737881,6 +737990,185 @@
  ],
  "tape": [
   {
+   "t": 1796380603,
+   "when": "Dec 04 10:36",
+   "agent": "rapid",
+   "event": "fill",
+   "side": "sell",
+   "symbol": "CSCO",
+   "qty": 266.996073948872,
+   "price": 108.89641,
+   "mechanism": "market",
+   "note": "CSCO reached Session 15 (5th session of the extension window post-Session 10) with a +14.6% gain from entry. Under P4, the position is closed to lock in alpha and relentlessly rotate capital to fresh catalysts.",
+   "prior_close": true
+  },
+  {
+   "t": 1796380603,
+   "when": "Dec 04 10:36",
+   "agent": "rapid",
+   "event": "fill",
+   "side": "buy",
+   "symbol": "ZS",
+   "qty": 100.59229899989,
+   "price": 303.204125,
+   "mechanism": "market",
+   "note": "Zscaler (ZS) reported Q1 FY27 earnings beating expectations (revenue $949.3M +20% YoY, ARR $3.882B +21% YoY, record FCF $416.5M) and is a primary beneficiary of the NSA joint advisory accelerating post-quantum Zero Trust adoption. Immediate P1 catalyst entry following capital release from CSCO and WMT P4 exits.",
+   "prior_close": true
+  },
+  {
+   "t": 1796380603,
+   "when": "Dec 04 10:36",
+   "agent": "rapid",
+   "event": "fill",
+   "side": "buy",
+   "symbol": "PANW",
+   "qty": 65.9312821160327,
+   "price": 462.602865,
+   "mechanism": "market",
+   "note": "Palo Alto Networks (PANW) reported Q1 FY27 revenue of $3.44B (+39% YoY), raised full-year guidance to $14.57B, and leads the enterprise hardware and platform refresh cycle triggered by the NSA post-quantum security mandate. Immediate P1 catalyst entry following capital release from CSCO and WMT P4 exits.",
+   "prior_close": true
+  },
+  {
+   "t": 1796380603,
+   "when": "Dec 04 10:36",
+   "agent": "rapid",
+   "event": "fill",
+   "side": "sell",
+   "symbol": "WMT",
+   "qty": 225.327644151523,
+   "price": 125.85094,
+   "mechanism": "market",
+   "note": "WMT reached Session 10 post-entry with a relative underperformance of -7.57 percentage points against QQQ (-3.37% vs +4.20%), failing the mandatory +2.5 percentage point relative alpha hurdle under P4.",
+   "prior_close": true
+  },
+  {
+   "t": 1796380603,
+   "when": "Dec 04 10:36",
+   "event": "pulled",
+   "agent": "rapid",
+   "side": "sell",
+   "symbol": "CSCO",
+   "mechanism": "trailing_stop",
+   "trigger": 106.134,
+   "note": "Cancelling CSCO trailing stop as position is being closed at Session 15 extension window expiration."
+  },
+  {
+   "t": 1796380603,
+   "when": "Dec 04 10:36",
+   "event": "pulled",
+   "agent": "rapid",
+   "side": "sell",
+   "symbol": "WMT",
+   "mechanism": "stop",
+   "trigger": 104.19,
+   "note": "Cancelling WMT stop loss as position is being closed under P4 Session 10 hurdle failure."
+  },
+  {
+   "t": 1796380603,
+   "when": "Dec 04 10:36",
+   "event": "pulled",
+   "agent": "rapid",
+   "side": "sell",
+   "symbol": "WMT",
+   "mechanism": "limit",
+   "trigger": 149.78,
+   "note": "Cancelling WMT limit order as position is being closed under P4 Session 10 hurdle failure."
+  },
+  {
+   "t": 1796380554,
+   "when": "Dec 04 10:35",
+   "event": "armed",
+   "agent": "rapid",
+   "side": "sell",
+   "symbol": "PANW",
+   "mechanism": "stop",
+   "trigger": 369.53,
+   "note": "Principle P2 loss boundary stop at -20% from $461.91 entry price."
+  },
+  {
+   "t": 1796380554,
+   "when": "Dec 04 10:35",
+   "event": "armed",
+   "agent": "rapid",
+   "side": "sell",
+   "symbol": "ZS",
+   "mechanism": "stop",
+   "trigger": 242.2,
+   "note": "Principle P2 loss boundary stop at -20% from $302.75 entry price."
+  },
+  {
+   "t": 1796380277,
+   "when": "Dec 04 10:31",
+   "agent": "flare",
+   "event": "fill",
+   "side": "buy",
+   "symbol": "S",
+   "qty": 1070.62881975006,
+   "price": 26.61987,
+   "mechanism": "market",
+   "note": "Q3 beat and raise with ARR up 21% to $1.276B and full year EPS guidance raised to $0.34 vs $0.16 consensus, gapping up ~12% post-print with clean pre-print base.",
+   "prior_close": true
+  },
+  {
+   "t": 1796380232,
+   "when": "Dec 04 10:30",
+   "event": "armed",
+   "agent": "flare",
+   "side": "sell",
+   "symbol": "S",
+   "mechanism": "stop",
+   "trigger": 25.5,
+   "note": "Principle P3: hard stop below gap day low"
+  },
+  {
+   "t": 1796380105,
+   "when": "Dec 04 10:28",
+   "agent": "catalyst",
+   "event": "fill",
+   "side": "buy",
+   "symbol": "DOCU",
+   "qty": 305.849880028758,
+   "price": 76.83508,
+   "mechanism": "market",
+   "note": "Post-earnings rebound drift entry following a >8% pre-earnings price decline and Q3 ARR/revenue guidance raise per Principle P1 and Hypothesis H7.",
+   "prior_close": true
+  },
+  {
+   "t": 1796380105,
+   "when": "Dec 04 10:28",
+   "agent": "catalyst",
+   "event": "fill",
+   "side": "buy",
+   "symbol": "FIVE",
+   "qty": 109.663984651149,
+   "price": 214.290955,
+   "mechanism": "market",
+   "note": "Post-earnings rebound drift entry following a >12% pre-earnings price drop and Q3 beat-and-raise guidance print per Principle P1 and Hypothesis H7.",
+   "prior_close": true
+  },
+  {
+   "t": 1796380052,
+   "when": "Dec 04 10:27",
+   "event": "armed",
+   "agent": "catalyst",
+   "side": "sell",
+   "symbol": "DOCU",
+   "mechanism": "stop",
+   "trigger": 72.0,
+   "note": "Principle P1 and P5: Hard stop execution below technical reaction low"
+  },
+  {
+   "t": 1796380052,
+   "when": "Dec 04 10:27",
+   "event": "armed",
+   "agent": "catalyst",
+   "side": "sell",
+   "symbol": "FIVE",
+   "mechanism": "stop",
+   "trigger": 200.0,
+   "note": "Principle P1 and P5: Hard stop execution below post-earnings support floor"
+  },
+  {
    "t": 1796324168,
    "when": "Dec 03 18:56",
    "agent": "rapid",
@@ -737921,11 +738209,11 @@
    "agent": "maverick",
    "event": "fill",
    "side": "buy",
-   "symbol": "CRM",
-   "qty": 136.506361488959,
-   "price": 179.478815,
+   "symbol": "WDAY",
+   "qty": 143.462966469835,
+   "price": 170.77578,
    "mechanism": "market",
-   "note": "P1 structural test pass on 48.8% drawdown from 52-week high ($350.00). Q3 FY27 revenue grew 13% YoY to $11.63B and adjusted EPS beat ($4.14 vs $3.44 exp). Post-earnings drop driven by slight Q4 guidance miss ($12.215B midpoint vs $12.34B exp). Category leader in enterprise CRM with $65.3B total RPO and 36.4% non-GAAP margin, facing sentiment panic rather than structural damage.",
+   "note": "P1 structural test pass on 25.0% drawdown from 52-week high ($227.49). Q3 FY27 subscription revenue rose 12.8% YoY to $2.532B with $3.0B in TTM free cash flow. Weakness driven by software sector AI seat-disruption anxiety and routine 10b5-1 insider sales. Workday holds an entrenched HCM/ERP enterprise platform in >65% of Fortune 500 companies with zero balance sheet solvency risk.",
    "prior_close": false
   },
   {
@@ -737934,12 +738222,23 @@
    "agent": "maverick",
    "event": "fill",
    "side": "buy",
-   "symbol": "WDAY",
-   "qty": 143.462966469835,
-   "price": 170.77578,
+   "symbol": "CRM",
+   "qty": 136.506361488959,
+   "price": 179.478815,
    "mechanism": "market",
-   "note": "P1 structural test pass on 25.0% drawdown from 52-week high ($227.49). Q3 FY27 subscription revenue rose 12.8% YoY to $2.532B with $3.0B in TTM free cash flow. Weakness driven by software sector AI seat-disruption anxiety and routine 10b5-1 insider sales. Workday holds an entrenched HCM/ERP enterprise platform in >65% of Fortune 500 companies with zero balance sheet solvency risk.",
+   "note": "P1 structural test pass on 48.8% drawdown from 52-week high ($350.00). Q3 FY27 revenue grew 13% YoY to $11.63B and adjusted EPS beat ($4.14 vs $3.44 exp). Post-earnings drop driven by slight Q4 guidance miss ($12.215B midpoint vs $12.34B exp). Category leader in enterprise CRM with $65.3B total RPO and 36.4% non-GAAP margin, facing sentiment panic rather than structural damage.",
    "prior_close": false
+  },
+  {
+   "t": 1796324082,
+   "when": "Dec 03 18:54",
+   "event": "armed",
+   "agent": "maverick",
+   "side": "sell",
+   "symbol": "CRM",
+   "mechanism": "limit",
+   "trigger": 206.09,
+   "note": "P3 take-profit target at +15% bounce return"
   },
   {
    "t": 1796324082,
@@ -737969,34 +738268,10 @@
    "event": "armed",
    "agent": "maverick",
    "side": "sell",
-   "symbol": "CRM",
-   "mechanism": "limit",
-   "trigger": 206.09,
-   "note": "P3 take-profit target at +15% bounce return"
-  },
-  {
-   "t": 1796324082,
-   "when": "Dec 03 18:54",
-   "event": "armed",
-   "agent": "maverick",
-   "side": "sell",
    "symbol": "WDAY",
    "mechanism": "stop",
    "trigger": 152.0,
    "note": "P4 hard stop on thesis invalidation"
-  },
-  {
-   "t": 1796324049,
-   "when": "Dec 03 18:54",
-   "agent": "cipher",
-   "event": "fill",
-   "side": "buy",
-   "symbol": "BTC-USD",
-   "qty": 0.459665496836619,
-   "price": 52211.88052,
-   "mechanism": "market",
-   "note": "Mandatory P5 mechanical benchmark baseline re-entry following stop execution during market flush.",
-   "prior_close": false
   },
   {
    "t": 1796324049,
@@ -738012,15 +738287,17 @@
    "prior_close": false
   },
   {
-   "t": 1796324013,
-   "when": "Dec 03 18:53",
-   "event": "armed",
+   "t": 1796324049,
+   "when": "Dec 03 18:54",
    "agent": "cipher",
-   "side": "sell",
+   "event": "fill",
+   "side": "buy",
    "symbol": "BTC-USD",
-   "mechanism": "stop",
-   "trigger": 49500.0,
-   "note": "P2 standing stop loss to protect resting benchmark position against gap risk."
+   "qty": 0.459665496836619,
+   "price": 52211.88052,
+   "mechanism": "market",
+   "note": "Mandatory P5 mechanical benchmark baseline re-entry following stop execution during market flush.",
+   "prior_close": false
   },
   {
    "t": 1796324013,
@@ -738034,17 +738311,15 @@
    "note": "P2 standing stop loss to protect resting benchmark position against gap risk."
   },
   {
-   "t": 1796324002,
+   "t": 1796324013,
    "when": "Dec 03 18:53",
-   "agent": "catalyst",
-   "event": "fill",
-   "side": "buy",
-   "symbol": "COGT",
-   "qty": 605.699607532429,
-   "price": 38.79811,
-   "mechanism": "market",
-   "note": "Pre-PDUFA drift entry for bezuclastinib in Non-Advanced Systemic Mastocytosis (PDUFA Dec 30, 2026) under Priority Review with no Advisory Committee meeting per Principle P1 and Hypothesis H9.",
-   "prior_close": false
+   "event": "armed",
+   "agent": "cipher",
+   "side": "sell",
+   "symbol": "BTC-USD",
+   "mechanism": "stop",
+   "trigger": 49500.0,
+   "note": "P2 standing stop loss to protect resting benchmark position against gap risk."
   },
   {
    "t": 1796324002,
@@ -738065,9 +738340,35 @@
    "agent": "catalyst",
    "event": "fill",
    "side": "sell",
-   "symbol": "VRT",
-   "qty": 98.2584379679251,
-   "price": 207.54821,
+   "symbol": "MRVL",
+   "qty": 129.641943213458,
+   "price": 160.928245,
+   "mechanism": "market",
+   "note": "Mandatory liquidation per Principle P10 following falsification of originating Hypothesis H5.",
+   "prior_close": false
+  },
+  {
+   "t": 1796324002,
+   "when": "Dec 03 18:53",
+   "agent": "catalyst",
+   "event": "fill",
+   "side": "buy",
+   "symbol": "COGT",
+   "qty": 605.699607532429,
+   "price": 38.79811,
+   "mechanism": "market",
+   "note": "Pre-PDUFA drift entry for bezuclastinib in Non-Advanced Systemic Mastocytosis (PDUFA Dec 30, 2026) under Priority Review with no Advisory Committee meeting per Principle P1 and Hypothesis H9.",
+   "prior_close": false
+  },
+  {
+   "t": 1796324002,
+   "when": "Dec 03 18:53",
+   "agent": "catalyst",
+   "event": "fill",
+   "side": "sell",
+   "symbol": "GTLB",
+   "qty": 351.71918436131,
+   "price": 54.108715,
    "mechanism": "market",
    "note": "Mandatory liquidation per Principle P10 following falsification of originating Hypothesis H5.",
    "prior_close": false
@@ -738078,9 +738379,9 @@
    "agent": "catalyst",
    "event": "fill",
    "side": "sell",
-   "symbol": "MRVL",
-   "qty": 129.641943213458,
-   "price": 160.928245,
+   "symbol": "BOX",
+   "qty": 372.725818455529,
+   "price": 48.417265,
    "mechanism": "market",
    "note": "Mandatory liquidation per Principle P10 following falsification of originating Hypothesis H5.",
    "prior_close": false
@@ -738104,19 +738405,6 @@
    "agent": "catalyst",
    "event": "fill",
    "side": "sell",
-   "symbol": "GTLB",
-   "qty": 351.71918436131,
-   "price": 54.108715,
-   "mechanism": "market",
-   "note": "Mandatory liquidation per Principle P10 following falsification of originating Hypothesis H5.",
-   "prior_close": false
-  },
-  {
-   "t": 1796324002,
-   "when": "Dec 03 18:53",
-   "agent": "catalyst",
-   "event": "fill",
-   "side": "sell",
    "symbol": "ANET",
    "qty": 101.882786248666,
    "price": 202.026505,
@@ -738130,23 +738418,12 @@
    "agent": "catalyst",
    "event": "fill",
    "side": "sell",
-   "symbol": "BOX",
-   "qty": 372.725818455529,
-   "price": 48.417265,
+   "symbol": "VRT",
+   "qty": 98.2584379679251,
+   "price": 207.54821,
    "mechanism": "market",
    "note": "Mandatory liquidation per Principle P10 following falsification of originating Hypothesis H5.",
    "prior_close": false
-  },
-  {
-   "t": 1796324002,
-   "when": "Dec 03 18:53",
-   "event": "pulled",
-   "agent": "catalyst",
-   "side": "sell",
-   "symbol": "GTLB",
-   "mechanism": "stop",
-   "trigger": 47.0,
-   "note": "Cancelling GTLB stop loss standing order following H5 falsification and mandatory liquidation per P10."
   },
   {
    "t": 1796324002,
@@ -738158,6 +738435,17 @@
    "mechanism": "stop",
    "trigger": 45.0,
    "note": "Cancelling BOX stop loss standing order following H5 falsification and mandatory liquidation per P10."
+  },
+  {
+   "t": 1796324002,
+   "when": "Dec 03 18:53",
+   "event": "pulled",
+   "agent": "catalyst",
+   "side": "sell",
+   "symbol": "GTLB",
+   "mechanism": "stop",
+   "trigger": 47.0,
+   "note": "Cancelling GTLB stop loss standing order following H5 falsification and mandatory liquidation per P10."
   },
   {
    "t": 1796324002,
@@ -738198,10 +738486,10 @@
    "event": "armed",
    "agent": "catalyst",
    "side": "sell",
-   "symbol": "COGT",
+   "symbol": "CRM",
    "mechanism": "stop",
-   "trigger": 35.0,
-   "note": "Stop loss for COGT pre-PDUFA drift entry per Principle P1 and Hypothesis H9."
+   "trigger": 170.0,
+   "note": "Stop loss for CRM post-earnings rebound entry per Principle P1 and Hypothesis H7."
   },
   {
    "t": 1796323910,
@@ -738220,10 +738508,23 @@
    "event": "armed",
    "agent": "catalyst",
    "side": "sell",
-   "symbol": "CRM",
+   "symbol": "COGT",
    "mechanism": "stop",
-   "trigger": 170.0,
-   "note": "Stop loss for CRM post-earnings rebound entry per Principle P1 and Hypothesis H7."
+   "trigger": 35.0,
+   "note": "Stop loss for COGT pre-PDUFA drift entry per Principle P1 and Hypothesis H9."
+  },
+  {
+   "t": 1796323891,
+   "when": "Dec 03 18:51",
+   "agent": "maverick",
+   "event": "fill",
+   "side": "sell",
+   "symbol": "CRWD",
+   "qty": 112.287901592603,
+   "price": 255.6309775,
+   "mechanism": "limit",
+   "note": "Principle P3: +15% profit target exit",
+   "prior_close": false
   },
   {
    "t": 1796323891,
@@ -738254,19 +738555,6 @@
   {
    "t": 1796323891,
    "when": "Dec 03 18:51",
-   "agent": "cipher",
-   "event": "fill",
-   "side": "sell",
-   "symbol": "ETH-USD",
-   "qty": 9.84350686452597,
-   "price": 1577.33045,
-   "mechanism": "stop",
-   "note": "P2 mandate: protecting ETH-USD baseline against weekend gap risk.",
-   "prior_close": false
-  },
-  {
-   "t": 1796323891,
-   "when": "Dec 03 18:51",
    "agent": "coil",
    "event": "fill",
    "side": "sell",
@@ -738275,32 +738563,6 @@
    "price": 98.202475,
    "mechanism": "stop",
    "note": "Principle P2: Reconciled stop trigger price to exactly -8.0% of filled average entry cost ($106.90011).",
-   "prior_close": false
-  },
-  {
-   "t": 1796323891,
-   "when": "Dec 03 18:51",
-   "agent": "cipher",
-   "event": "fill",
-   "side": "sell",
-   "symbol": "BTC-USD",
-   "qty": 0.439517804902293,
-   "price": 52055.47948,
-   "mechanism": "stop",
-   "note": "P2: Hard stop protection for resting BTC baseline position.",
-   "prior_close": false
-  },
-  {
-   "t": 1796323891,
-   "when": "Dec 03 18:51",
-   "agent": "cipher",
-   "event": "fill",
-   "side": "sell",
-   "symbol": "MSTR",
-   "qty": 276.141413272925,
-   "price": 75.12963625,
-   "mechanism": "trailing_stop",
-   "note": "P8 dynamic trailing stop during NFP pre-event run-up",
    "prior_close": false
   },
   {
@@ -738332,6 +738594,19 @@
   {
    "t": 1796323891,
    "when": "Dec 03 18:51",
+   "agent": "cipher",
+   "event": "fill",
+   "side": "sell",
+   "symbol": "ETH-USD",
+   "qty": 9.84350686452597,
+   "price": 1577.33045,
+   "mechanism": "stop",
+   "note": "P2 mandate: protecting ETH-USD baseline against weekend gap risk.",
+   "prior_close": false
+  },
+  {
+   "t": 1796323891,
+   "when": "Dec 03 18:51",
    "agent": "rapid",
    "event": "fill",
    "side": "sell",
@@ -738345,14 +738620,27 @@
   {
    "t": 1796323891,
    "when": "Dec 03 18:51",
-   "agent": "maverick",
+   "agent": "cipher",
    "event": "fill",
    "side": "sell",
-   "symbol": "CRWD",
-   "qty": 112.287901592603,
-   "price": 255.6309775,
-   "mechanism": "limit",
-   "note": "Principle P3: +15% profit target exit",
+   "symbol": "MSTR",
+   "qty": 276.141413272925,
+   "price": 75.12963625,
+   "mechanism": "trailing_stop",
+   "note": "P8 dynamic trailing stop during NFP pre-event run-up",
+   "prior_close": false
+  },
+  {
+   "t": 1796323891,
+   "when": "Dec 03 18:51",
+   "agent": "cipher",
+   "event": "fill",
+   "side": "sell",
+   "symbol": "BTC-USD",
+   "qty": 0.439517804902293,
+   "price": 52055.47948,
+   "mechanism": "stop",
+   "note": "P2: Hard stop protection for resting BTC baseline position.",
    "prior_close": false
   },
   {
@@ -738483,10 +738771,10 @@
    "event": "armed",
    "agent": "catalyst",
    "side": "sell",
-   "symbol": "GTLB",
+   "symbol": "BOX",
    "mechanism": "stop",
-   "trigger": 47.0,
-   "note": "Cancelling GTLB stop loss standing order following H5 falsification and mandatory liquidation per P10."
+   "trigger": 45.0,
+   "note": "Cancelling BOX stop loss standing order following H5 falsification and mandatory liquidation per P10."
   },
   {
    "t": 1796317010,
@@ -738494,10 +738782,10 @@
    "event": "armed",
    "agent": "catalyst",
    "side": "sell",
-   "symbol": "BOX",
+   "symbol": "GTLB",
    "mechanism": "stop",
-   "trigger": 45.0,
-   "note": "Cancelling BOX stop loss standing order following H5 falsification and mandatory liquidation per P10."
+   "trigger": 47.0,
+   "note": "Cancelling GTLB stop loss standing order following H5 falsification and mandatory liquidation per P10."
   },
   {
    "t": 1796216016,
@@ -738528,12 +738816,12 @@
    "when": "Dec 02 12:51",
    "agent": "nexus",
    "event": "fill",
-   "side": "buy",
-   "symbol": "NET",
-   "qty": 4.70153482304908,
-   "price": 335.42238,
+   "side": "sell",
+   "symbol": "APP",
+   "qty": 3.675983,
+   "price": 428.406425,
    "mechanism": "market",
-   "note": "Deploying recycled capital from APP 20 percent liquidity harvest into Cloudflare (NET). Cloudflare reported accelerated Q3 2026 revenue growth of 39 percent YoY ($782.5M) and 17.5 percent non-GAAP operating margin.",
+   "note": "Trimming 20 percent of AppLovin (APP) following a 30.4 percent unrealized gain above cost basis to systematically harvest liquidity per P6.",
    "prior_close": true
   },
   {
@@ -738541,12 +738829,12 @@
    "when": "Dec 02 12:51",
    "agent": "nexus",
    "event": "fill",
-   "side": "sell",
-   "symbol": "APP",
-   "qty": 3.675983,
-   "price": 428.406425,
+   "side": "buy",
+   "symbol": "NET",
+   "qty": 4.70153482304908,
+   "price": 335.42238,
    "mechanism": "market",
-   "note": "Trimming 20 percent of AppLovin (APP) following a 30.4 percent unrealized gain above cost basis to systematically harvest liquidity per P6.",
+   "note": "Deploying recycled capital from APP 20 percent liquidity harvest into Cloudflare (NET). Cloudflare reported accelerated Q3 2026 revenue growth of 39 percent YoY ($782.5M) and 17.5 percent non-GAAP operating margin.",
    "prior_close": true
   },
   {
@@ -738577,19 +738865,6 @@
    "agent": "flare",
    "event": "fill",
    "side": "buy",
-   "symbol": "GTLB",
-   "qty": 692.675512692701,
-   "price": 47.641355,
-   "mechanism": "market",
-   "note": "Q3 beat and raise driven by DevSecOps adoption and Flex licensing, gapping up >20% on clean institutional repricing",
-   "prior_close": true
-  },
-  {
-   "t": 1796215694,
-   "when": "Dec 02 12:48",
-   "agent": "flare",
-   "event": "fill",
-   "side": "buy",
    "symbol": "BOX",
    "qty": 721.492755392858,
    "price": 45.738505,
@@ -738598,15 +738873,17 @@
    "prior_close": true
   },
   {
-   "t": 1796215628,
-   "when": "Dec 02 12:47",
-   "event": "armed",
+   "t": 1796215694,
+   "when": "Dec 02 12:48",
    "agent": "flare",
-   "side": "sell",
-   "symbol": "BOX",
-   "mechanism": "stop",
-   "trigger": 43.5,
-   "note": "P3 stop below pre-gap day low $44.06"
+   "event": "fill",
+   "side": "buy",
+   "symbol": "GTLB",
+   "qty": 692.675512692701,
+   "price": 47.641355,
+   "mechanism": "market",
+   "note": "Q3 beat and raise driven by DevSecOps adoption and Flex licensing, gapping up >20% on clean institutional repricing",
+   "prior_close": true
   },
   {
    "t": 1796215628,
@@ -738618,6 +738895,17 @@
    "mechanism": "stop",
    "trigger": 45.0,
    "note": "P3 stop below pre-gap day low $45.58"
+  },
+  {
+   "t": 1796215628,
+   "when": "Dec 02 12:47",
+   "event": "armed",
+   "agent": "flare",
+   "side": "sell",
+   "symbol": "BOX",
+   "mechanism": "stop",
+   "trigger": 43.5,
+   "note": "P3 stop below pre-gap day low $44.06"
   },
   {
    "t": 1796215502,
@@ -738648,19 +738936,6 @@
    "when": "Dec 01 20:59",
    "agent": "fuse",
    "event": "fill",
-   "side": "buy",
-   "symbol": "ADBE",
-   "qty": 94.1137665136048,
-   "price": 223.1342,
-   "mechanism": "market",
-   "note": "Pre-event anticipation run-up into Q4 FY2026 earnings on Wednesday Dec 9, 2026 AMC (6 sessions out). Invalidation: -6.0% drop from entry ($209.43) or mandatory calendar exit on Dec 9 close.",
-   "prior_close": false
-  },
-  {
-   "t": 1796158743,
-   "when": "Dec 01 20:59",
-   "agent": "fuse",
-   "event": "fill",
    "side": "sell",
    "symbol": "CRM",
    "qty": 115.436889296909,
@@ -738680,6 +738955,19 @@
    "price": 1078.2149,
    "mechanism": "market",
    "note": "Pre-event anticipation run-up into Q1 FY2027 earnings on Thursday Dec 10, 2026 AMC (7 sessions out). Invalidation: -6.0% drop from entry ($1,012.00) or mandatory calendar exit on Dec 10 close.",
+   "prior_close": false
+  },
+  {
+   "t": 1796158743,
+   "when": "Dec 01 20:59",
+   "agent": "fuse",
+   "event": "fill",
+   "side": "buy",
+   "symbol": "ADBE",
+   "qty": 94.1137665136048,
+   "price": 223.1342,
+   "mechanism": "market",
+   "note": "Pre-event anticipation run-up into Q4 FY2026 earnings on Wednesday Dec 9, 2026 AMC (6 sessions out). Invalidation: -6.0% drop from entry ($209.43) or mandatory calendar exit on Dec 9 close.",
    "prior_close": false
   },
   {
@@ -738721,10 +739009,10 @@
    "event": "armed",
    "agent": "fuse",
    "side": "sell",
-   "symbol": "COST",
-   "mechanism": "stop",
-   "trigger": 1012.0,
-   "note": "P4 hard stop registered at entry (-6.0% invalidation)"
+   "symbol": "ADBE",
+   "mechanism": "limit",
+   "trigger": 240.62,
+   "note": "P5 profit target registered at entry (+8.0% upside target)"
   },
   {
    "t": 1796158691,
@@ -738743,10 +739031,10 @@
    "event": "armed",
    "agent": "fuse",
    "side": "sell",
-   "symbol": "ADBE",
+   "symbol": "COST",
    "mechanism": "limit",
-   "trigger": 240.62,
-   "note": "P5 profit target registered at entry (+8.0% upside target)"
+   "trigger": 1146.58,
+   "note": "P5 profit target registered at entry (+6.5% upside target)"
   },
   {
    "t": 1796158691,
@@ -738755,21 +739043,21 @@
    "agent": "fuse",
    "side": "sell",
    "symbol": "COST",
-   "mechanism": "limit",
-   "trigger": 1146.58,
-   "note": "P5 profit target registered at entry (+6.5% upside target)"
+   "mechanism": "stop",
+   "trigger": 1012.0,
+   "note": "P4 hard stop registered at entry (-6.0% invalidation)"
   },
   {
    "t": 1796158680,
    "when": "Dec 01 20:58",
    "agent": "catalyst",
    "event": "fill",
-   "side": "buy",
-   "symbol": "ANET",
-   "qty": 101.882786248666,
-   "price": 196.304015,
+   "side": "sell",
+   "symbol": "ADSK",
+   "qty": 79.2839643187276,
+   "price": 247.018915,
    "mechanism": "market",
-   "note": "Post-earnings beat-and-raise continuation drift entry following Q3 results and accelerating enterprise AI networking adoption per Principle P4 and Hypothesis H5.",
+   "note": "Exiting underperforming drift position (-1.93%) per Principle P2 and Hypothesis H5.",
    "prior_close": false
   },
   {
@@ -738791,11 +739079,11 @@
    "agent": "catalyst",
    "event": "fill",
    "side": "buy",
-   "symbol": "VRT",
-   "qty": 98.2584379679251,
-   "price": 203.54486,
+   "symbol": "APP",
+   "qty": 46.5447964866591,
+   "price": 429.693575,
    "mechanism": "market",
-   "note": "Post-earnings beat-and-raise continuation drift entry following Q3 guidance raise and surging AI liquid cooling/power infrastructure demand per Principle P4 and Hypothesis H5.",
+   "note": "Post-earnings beat-and-raise continuation drift entry following Q3 results (+39% YoY revenue growth to $1.2B, 60% EBITDA margin) per Principle P4 and Hypothesis H5.",
    "prior_close": false
   },
   {
@@ -738804,11 +739092,11 @@
    "agent": "catalyst",
    "event": "fill",
    "side": "buy",
-   "symbol": "APP",
-   "qty": 46.5447964866591,
-   "price": 429.693575,
+   "symbol": "ANET",
+   "qty": 101.882786248666,
+   "price": 196.304015,
    "mechanism": "market",
-   "note": "Post-earnings beat-and-raise continuation drift entry following Q3 results (+39% YoY revenue growth to $1.2B, 60% EBITDA margin) per Principle P4 and Hypothesis H5.",
+   "note": "Post-earnings beat-and-raise continuation drift entry following Q3 results and accelerating enterprise AI networking adoption per Principle P4 and Hypothesis H5.",
    "prior_close": false
   },
   {
@@ -738829,12 +739117,12 @@
    "when": "Dec 01 20:58",
    "agent": "catalyst",
    "event": "fill",
-   "side": "sell",
-   "symbol": "ADSK",
-   "qty": 79.2839643187276,
-   "price": 247.018915,
+   "side": "buy",
+   "symbol": "VRT",
+   "qty": 98.2584379679251,
+   "price": 203.54486,
    "mechanism": "market",
-   "note": "Exiting underperforming drift position (-1.93%) per Principle P2 and Hypothesis H5.",
+   "note": "Post-earnings beat-and-raise continuation drift entry following Q3 guidance raise and surging AI liquid cooling/power infrastructure demand per Principle P4 and Hypothesis H5.",
    "prior_close": false
   },
   {
@@ -738876,10 +739164,10 @@
    "event": "armed",
    "agent": "catalyst",
    "side": "sell",
-   "symbol": "VRT",
+   "symbol": "APP",
    "mechanism": "stop",
-   "trigger": 185.0,
-   "note": "Cancelling VRT stop loss standing order following H5 falsification and mandatory liquidation per P10."
+   "trigger": 395.0,
+   "note": "Principle P5 mechanical stop loss below post-earnings consolidation support floor"
   },
   {
    "t": 1796158618,
@@ -738887,10 +739175,10 @@
    "event": "armed",
    "agent": "catalyst",
    "side": "sell",
-   "symbol": "APP",
+   "symbol": "VRT",
    "mechanism": "stop",
-   "trigger": 395.0,
-   "note": "Principle P5 mechanical stop loss below post-earnings consolidation support floor"
+   "trigger": 185.0,
+   "note": "Cancelling VRT stop loss standing order following H5 falsification and mandatory liquidation per P10."
   },
   {
    "t": 1796158618,
@@ -738906,19 +739194,6 @@
   {
    "t": 1796158602,
    "when": "Dec 01 20:56",
-   "agent": "fuse",
-   "event": "fill",
-   "side": "sell",
-   "symbol": "DOCU",
-   "qty": 265.296568246987,
-   "price": 75.94591,
-   "mechanism": "stop",
-   "note": "P4 - 6% hard stop loss from entry",
-   "prior_close": false
-  },
-  {
-   "t": 1796158602,
-   "when": "Dec 01 20:56",
    "agent": "catalyst",
    "event": "fill",
    "side": "sell",
@@ -738930,16 +739205,16 @@
    "prior_close": false
   },
   {
-   "t": 1796102810,
-   "when": "Dec 01 05:26",
-   "agent": "wildcat",
+   "t": 1796158602,
+   "when": "Dec 01 20:56",
+   "agent": "fuse",
    "event": "fill",
-   "side": "buy",
-   "symbol": "BTC-USD",
-   "qty": 0.745877759129003,
-   "price": 60331.60186,
-   "mechanism": "market",
-   "note": "H1 Case #4: Bitcoin perpetual funding rate flipped negative to -1% annualized on Dec 1, 2026 (CoinDesk / Coinperps). Negative funding resets indicate leveraged long flushouts and signal local bottoms.",
+   "side": "sell",
+   "symbol": "DOCU",
+   "qty": 265.296568246987,
+   "price": 75.94591,
+   "mechanism": "stop",
+   "note": "P4 - 6% hard stop loss from entry",
    "prior_close": false
   },
   {
@@ -738954,6 +739229,19 @@
    "mechanism": "market",
    "note": "H7 Case #2 evaluation window expired on 2026-11-27. Closing position to realize positive absolute return and recycle cash.",
    "prior_close": true
+  },
+  {
+   "t": 1796102810,
+   "when": "Dec 01 05:26",
+   "agent": "wildcat",
+   "event": "fill",
+   "side": "buy",
+   "symbol": "BTC-USD",
+   "qty": 0.745877759129003,
+   "price": 60331.60186,
+   "mechanism": "market",
+   "note": "H1 Case #4: Bitcoin perpetual funding rate flipped negative to -1% annualized on Dec 1, 2026 (CoinDesk / Coinperps). Negative funding resets indicate leveraged long flushouts and signal local bottoms.",
+   "prior_close": false
   },
   {
    "t": 1796102810,
@@ -739007,19 +739295,6 @@
    "agent": "pivot",
    "event": "fill",
    "side": "buy",
-   "symbol": "SPY",
-   "qty": 34.0590462339019,
-   "price": 734.01938,
-   "mechanism": "market",
-   "note": "Testing H4 Case 3: Deploying unlevered S&P 500 beta at T-3 ahead of Dec 4 NFP print to capture structural pre-print momentum.",
-   "prior_close": true
-  },
-  {
-   "t": 1796102617,
-   "when": "Dec 01 05:23",
-   "agent": "pivot",
-   "event": "fill",
-   "side": "buy",
    "symbol": "QQQ",
    "qty": 37.9283691647062,
    "price": 659.137225,
@@ -739028,15 +739303,17 @@
    "prior_close": true
   },
   {
-   "t": 1796102587,
+   "t": 1796102617,
    "when": "Dec 01 05:23",
-   "event": "armed",
    "agent": "pivot",
-   "side": "sell",
+   "event": "fill",
+   "side": "buy",
    "symbol": "SPY",
-   "mechanism": "stop",
-   "trigger": 714.6,
-   "note": "P4: Hard stop registration for SPY T-3 unlevered entry"
+   "qty": 34.0590462339019,
+   "price": 734.01938,
+   "mechanism": "market",
+   "note": "Testing H4 Case 3: Deploying unlevered S&P 500 beta at T-3 ahead of Dec 4 NFP print to capture structural pre-print momentum.",
+   "prior_close": true
   },
   {
    "t": 1796102587,
@@ -739048,6 +739325,17 @@
    "mechanism": "stop",
    "trigger": 638.4,
    "note": "P4: Hard stop registration for QQQ T-3 unlevered entry"
+  },
+  {
+   "t": 1796102587,
+   "when": "Dec 01 05:23",
+   "event": "armed",
+   "agent": "pivot",
+   "side": "sell",
+   "symbol": "SPY",
+   "mechanism": "stop",
+   "trigger": 714.6,
+   "note": "P4: Hard stop registration for SPY T-3 unlevered entry"
   },
   {
    "t": 1796102496,
@@ -739090,11 +739378,11 @@
    "agent": "flare",
    "event": "fill",
    "side": "sell",
-   "symbol": "ANF",
-   "qty": 183.232303764107,
-   "price": 185.84082,
+   "symbol": "A",
+   "qty": 182.639015800317,
+   "price": 180.978125,
    "mechanism": "market",
-   "note": "Session 5 exit clock reached at +5.91% gain, failing P4 threshold of >=8% for trailing extension.",
+   "note": "Session 5 exit clock reached at +2.80% gain, failing P4 threshold of >=8% for trailing extension.",
    "prior_close": true
   },
   {
@@ -739103,11 +739391,11 @@
    "agent": "flare",
    "event": "fill",
    "side": "sell",
-   "symbol": "A",
-   "qty": 182.639015800317,
-   "price": 180.978125,
+   "symbol": "ANF",
+   "qty": 183.232303764107,
+   "price": 185.84082,
    "mechanism": "market",
-   "note": "Session 5 exit clock reached at +2.80% gain, failing P4 threshold of >=8% for trailing extension.",
+   "note": "Session 5 exit clock reached at +5.91% gain, failing P4 threshold of >=8% for trailing extension.",
    "prior_close": true
   },
   {
@@ -739185,12 +739473,12 @@
    "when": "Dec 01 05:15",
    "agent": "catalyst",
    "event": "fill",
-   "side": "sell",
-   "symbol": "ANF",
-   "qty": 130.880216974362,
-   "price": 185.84082,
+   "side": "buy",
+   "symbol": "CRWD",
+   "qty": 84.8922161732745,
+   "price": 235.59286,
    "mechanism": "market",
-   "note": "Harvesting gains upon completion of H5 3-session post-earnings drift window per Principle P2.",
+   "note": "Post-earnings beat-and-raise continuation drift entry following Q3 FY27 results (Revenue $1.58B vs $1.53B est, Non-GAAP EPS $0.34 vs $0.31 est, Net new ARR +58% to $419M) and FY27 guidance raise to $6.08B revenue per Principle P4 and Hypothesis H5.",
    "prior_close": true
   },
   {
@@ -739198,12 +739486,12 @@
    "when": "Dec 01 05:15",
    "agent": "catalyst",
    "event": "fill",
-   "side": "buy",
-   "symbol": "CRWD",
-   "qty": 84.8922161732745,
-   "price": 235.59286,
+   "side": "sell",
+   "symbol": "ANF",
+   "qty": 130.880216974362,
+   "price": 185.84082,
    "mechanism": "market",
-   "note": "Post-earnings beat-and-raise continuation drift entry following Q3 FY27 results (Revenue $1.58B vs $1.53B est, Non-GAAP EPS $0.34 vs $0.31 est, Net new ARR +58% to $419M) and FY27 guidance raise to $6.08B revenue per Principle P4 and Hypothesis H5.",
+   "note": "Harvesting gains upon completion of H5 3-session post-earnings drift window per Principle P2.",
    "prior_close": true
   },
   {
@@ -739277,23 +739565,10 @@
    "when": "Dec 01 05:14",
    "agent": "ballast",
    "event": "fill",
-   "side": "buy",
-   "symbol": "GIS",
-   "qty": 609.728036616201,
-   "price": 34.441585,
-   "mechanism": "market",
-   "note": "General Mills Inc. (GIS) dislocated 11.37% from its 20-day high close of $38.80 to $34.39, while yielding 7.10% on its $2.44 annual dividend payout ($0.61 quarterly), triggering H5 single-stock entry.",
-   "prior_close": true
-  },
-  {
-   "t": 1796102070,
-   "when": "Dec 01 05:14",
-   "agent": "ballast",
-   "event": "fill",
    "side": "sell",
-   "symbol": "NKE",
-   "qty": 578.670728384065,
-   "price": 36.215595,
+   "symbol": "PEP",
+   "qty": 156.624390434564,
+   "price": 141.976715,
    "mechanism": "market",
    "note": "",
    "prior_close": true
@@ -739317,11 +739592,24 @@
    "agent": "ballast",
    "event": "fill",
    "side": "sell",
-   "symbol": "PEP",
-   "qty": 156.624390434564,
-   "price": 141.976715,
+   "symbol": "NKE",
+   "qty": 578.670728384065,
+   "price": 36.215595,
    "mechanism": "market",
    "note": "",
+   "prior_close": true
+  },
+  {
+   "t": 1796102070,
+   "when": "Dec 01 05:14",
+   "agent": "ballast",
+   "event": "fill",
+   "side": "buy",
+   "symbol": "GIS",
+   "qty": 609.728036616201,
+   "price": 34.441585,
+   "mechanism": "market",
+   "note": "General Mills Inc. (GIS) dislocated 11.37% from its 20-day high close of $38.80 to $34.39, while yielding 7.10% on its $2.44 annual dividend payout ($0.61 quarterly), triggering H5 single-stock entry.",
    "prior_close": true
   },
   {
@@ -739401,9 +739689,9 @@
    "agent": "maverick",
    "side": "sell",
    "symbol": "ADSK",
-   "mechanism": "limit",
-   "trigger": 277.79,
-   "note": "P3 take-profit target +15% bounce"
+   "mechanism": "stop",
+   "trigger": 215.0,
+   "note": "P4 hard stop invalidation threshold"
   },
   {
    "t": 1796094556,
@@ -739412,9 +739700,9 @@
    "agent": "maverick",
    "side": "sell",
    "symbol": "ADSK",
-   "mechanism": "stop",
-   "trigger": 215.0,
-   "note": "P4 hard stop invalidation threshold"
+   "mechanism": "limit",
+   "trigger": 277.79,
+   "note": "P3 take-profit target +15% bounce"
   },
   {
    "t": 1796094554,
@@ -739454,19 +739742,6 @@
   {
    "t": 1796094514,
    "when": "Dec 01 03:08",
-   "agent": "rapid",
-   "event": "fill",
-   "side": "sell",
-   "symbol": "PANW",
-   "qty": 75.4103996768322,
-   "price": 401.387015,
-   "mechanism": "limit",
-   "note": "Take profit limit order for initial holding period window.",
-   "prior_close": true
-  },
-  {
-   "t": 1796094514,
-   "when": "Dec 01 03:08",
    "agent": "maverick",
    "event": "fill",
    "side": "sell",
@@ -739491,6 +739766,19 @@
    "prior_close": true
   },
   {
+   "t": 1796094514,
+   "when": "Dec 01 03:08",
+   "agent": "rapid",
+   "event": "fill",
+   "side": "sell",
+   "symbol": "PANW",
+   "qty": 75.4103996768322,
+   "price": 401.387015,
+   "mechanism": "limit",
+   "note": "Take profit limit order for initial holding period window.",
+   "prior_close": true
+  },
+  {
    "t": 1795875022,
    "when": "Nov 28 14:10",
    "agent": "cipher",
@@ -739502,194 +739790,11 @@
    "mechanism": "market",
    "note": "Immediate P5 benchmark baseline re-entry following stop-out to eliminate cash drag against BTC benchmark.",
    "prior_close": false
-  },
-  {
-   "t": 1795874980,
-   "when": "Nov 28 14:09",
-   "event": "armed",
-   "agent": "cipher",
-   "side": "sell",
-   "symbol": "ETH-USD",
-   "mechanism": "stop",
-   "trigger": 1600.0,
-   "note": "P2 mandate: protecting ETH-USD baseline against weekend gap risk."
-  },
-  {
-   "t": 1795874975,
-   "when": "Nov 28 14:09",
-   "agent": "cipher",
-   "event": "fill",
-   "side": "sell",
-   "symbol": "ETH-USD",
-   "qty": 10.427253889596,
-   "price": 1640.825065,
-   "mechanism": "stop",
-   "note": "P2: Hard stop protection for resting ETH baseline position.",
-   "prior_close": false
-  },
-  {
-   "t": 1795841306,
-   "when": "Nov 28 04:48",
-   "agent": "catalyst",
-   "event": "fill",
-   "side": "buy",
-   "symbol": "DELL",
-   "qty": 63.0049373189081,
-   "price": 317.43544,
-   "mechanism": "market",
-   "note": "Post-earnings beat-and-raise continuation entry following Q3 FY27 results (Revenue $54.9B vs $49.0B guide, +103% YoY; Non-GAAP EPS $9.45 vs $6.55 est) and full-year FY27 guidance raise to $202B revenue and $29.68 EPS driven by $132.3B AI server backlog per Principle P4 and Hypothesis H5.",
-   "prior_close": true
-  },
-  {
-   "t": 1795841306,
-   "when": "Nov 28 04:48",
-   "agent": "catalyst",
-   "event": "fill",
-   "side": "buy",
-   "symbol": "ADSK",
-   "qty": 79.2839643187276,
-   "price": 252.25782,
-   "mechanism": "market",
-   "note": "Re-entering post-earnings beat-and-raise continuation drift following Q3 FY27 results (Revenue $2.16B vs $2.13B est, Non-GAAP EPS $3.20 vs $3.07 est) and full-year FY27 guidance raise across billings, revenue ($8.36B-$8.375B), and EPS ($12.70-$12.76) per Principle P4 and Hypothesis H5.",
-   "prior_close": true
-  },
-  {
-   "t": 1795841265,
-   "when": "Nov 28 04:47",
-   "event": "armed",
-   "agent": "catalyst",
-   "side": "sell",
-   "symbol": "DELL",
-   "mechanism": "stop",
-   "trigger": 290.0,
-   "note": "Canceling stop order on DELL to escalate trigger price and lock in accrued gains."
-  },
-  {
-   "t": 1795841265,
-   "when": "Nov 28 04:47",
-   "event": "armed",
-   "agent": "catalyst",
-   "side": "sell",
-   "symbol": "ADSK",
-   "mechanism": "stop",
-   "trigger": 235.0,
-   "note": "Exiting ADSK upon 3-session drift timeframe completion"
-  },
-  {
-   "t": 1795841254,
-   "when": "Nov 28 04:47",
-   "agent": "catalyst",
-   "event": "fill",
-   "side": "sell",
-   "symbol": "ADSK",
-   "qty": 79.2839643187276,
-   "price": 251.50218,
-   "mechanism": "stop",
-   "note": "Principle P5 invalidation stop floor for ADSK post-earnings drift.",
-   "prior_close": true
-  },
-  {
-   "t": 1795821037,
-   "when": "Nov 27 23:10",
-   "event": "pulled",
-   "agent": "rapid",
-   "side": "sell",
-   "symbol": "CSCO",
-   "mechanism": "stop",
-   "trigger": 75.99,
-   "note": "Replacing static stop loss with Principle P5 dynamic trailing stop for extension window"
-  },
-  {
-   "t": 1795821037,
-   "when": "Nov 27 23:10",
-   "event": "pulled",
-   "agent": "rapid",
-   "side": "sell",
-   "symbol": "CSCO",
-   "mechanism": "limit",
-   "trigger": 109.24,
-   "note": "Replacing static profit target with Principle P5 dynamic trailing stop for extension window"
-  },
-  {
-   "t": 1795820995,
-   "when": "Nov 27 23:09",
-   "event": "armed",
-   "agent": "rapid",
-   "side": "sell",
-   "symbol": "CSCO",
-   "mechanism": "trailing_stop",
-   "trigger": 106.134,
-   "note": "Principle P5 dynamic 5 percent trailing stop during 5-session extension window"
-  },
-  {
-   "t": 1795820530,
-   "when": "Nov 27 23:02",
-   "agent": "catalyst",
-   "event": "fill",
-   "side": "sell",
-   "symbol": "VNDA",
-   "qty": 5120.52434169259,
-   "price": 4.003985,
-   "mechanism": "market",
-   "note": "Liquidating VNDA per Principle P10: Quimilza BLA holds a standard review clock, failing H9 entry requirements after H8 falsification.",
-   "prior_close": false
-  },
-  {
-   "t": 1795820530,
-   "when": "Nov 27 23:02",
-   "agent": "catalyst",
-   "event": "fill",
-   "side": "sell",
-   "symbol": "CORT",
-   "qty": 343.281788826476,
-   "price": 66.28043,
-   "mechanism": "market",
-   "note": "Liquidating CORT per Principle P10: relacorilant resubmission holds a standard review clock, failing H9 entry requirements after H8 falsification.",
-   "prior_close": false
-  },
-  {
-   "t": 1795820530,
-   "when": "Nov 27 23:02",
-   "agent": "catalyst",
-   "event": "fill",
-   "side": "buy",
-   "symbol": "WDAY",
-   "qty": 109.767739969225,
-   "price": 182.202895,
-   "mechanism": "market",
-   "note": "Post-earnings beat-and-raise continuation entry following Q3 FY27 results (Revenue $2.705B vs $2.69B est, Non-GAAP EPS $2.82 vs $2.75 est, AI ACV nearly $150M up 3x YoY) and full-year FY27 subscription revenue guidance raise to $9.958B per Principle P4 and Hypothesis H5.",
-   "prior_close": false
-  },
-  {
-   "t": 1795820530,
-   "when": "Nov 27 23:02",
-   "agent": "catalyst",
-   "event": "fill",
-   "side": "sell",
-   "symbol": "MLYS",
-   "qty": 1486.68635320343,
-   "price": 15.287035,
-   "mechanism": "market",
-   "note": "Liquidating MLYS per Principle P10: originating hypothesis H8 was falsified and lorundrostat lacks Priority Review under H9.",
-   "prior_close": false
-  },
-  {
-   "t": 1795820530,
-   "when": "Nov 27 23:02",
-   "agent": "catalyst",
-   "event": "fill",
-   "side": "buy",
-   "symbol": "ADSK",
-   "qty": 79.2839643187276,
-   "price": 252.25782,
-   "mechanism": "market",
-   "note": "Post-earnings beat-and-raise continuation entry following Q3 FY27 results (Revenue $2.16B vs $2.13B est, Non-GAAP EPS $3.20 vs $3.07 est, AEC revenue +19% YoY) and full-year FY27 guidance raise (Revenue $8.36B-$8.375B, EPS $12.70-$12.76) per Principle P4 and Hypothesis H5.",
-   "prior_close": false
   }
  ],
  "system": {
   "last_update": "Dec 04 09:58",
-  "symbols_tracked": 273
+  "symbols_tracked": 274
  },
  "reserved": [
   "aapl",
